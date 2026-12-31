@@ -1,73 +1,37 @@
-<h1 align="center">Hi 👋, I'm Ghost Alpha</h1>
-<h3 align="center">A fullstack developer</h3>
+# Ghost Alpha
 
-- 🌱 I’m currently learning **New technologies**
+**Senior Fullstack & DevTools Engineer** · TypeScript · Node.js · React · Distributed Systems
 
-- 💬 Ask me about **anything related to Javascript or Typescript**
+I have 5+ years of experience building production fullstack web applications, high-performance interactive UIs, and local-first developer tools. I care deeply about clean system architecture, developer experience, and resilient engineering.
 
-- 📄 More than 5 years of experience
+---
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-</p>
+## Featured Open Source
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left">
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer">
-    <img
-      src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg"
-      alt="javascript"
-      width="40"
-      height="40"
-    />
-  </a>
-   <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer">
-    <img
-      src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg"
-      alt="typescript"
-      width="40"
-      height="40"
-    />
-  </a>
-  <a href="https://nestjs.com/" target="_blank" rel="noreferrer">
-    <img
-      src="https://raw.githubusercontent.com/devicons/devicon/ca28c779441053191ff11710fe24a9e6c23690d6/icons/nestjs/nestjs-original.svg"
-      alt="nestjs"
-      width="40"
-      height="40"
-    />
-  </a>
-  <a href="https://nodejs.org" target="_blank" rel="noreferrer">
-    <img
-      src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg"
-      alt="nodejs"
-      width="40"
-      height="40"
-    />
-  </a>
-  <a href="https://reactjs.org/" target="_blank" rel="noreferrer">
-    <img
-      src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg"
-      alt="react"
-      width="40"
-      height="40"
-    />
-  </a>
-  <a href="https://redux.js.org" target="_blank" rel="noreferrer">
-    <img
-      src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg"
-      alt="redux"
-      width="40"
-      height="40"
-    />
-  </a>
-  <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer">
-    <img
-      src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg"
-      alt="tailwind"
-      width="40"
-      height="40"
-    />
-  </a>
-</p>
+| Project | Description | Stack / Links |
+| :--- | :--- | :--- |
+| [**dnd-tree-sortable**](https://github.com/ductinhkzz/dnd-tree-sortable) | Accessible drag-and-drop React sortable tree & shadcn/ui registry with virtualization, keyboard controls, and controlled state. | `React 19` `Tailwind v4` `@dnd-kit` · [Live Demo](https://ductinhkzz.github.io/dnd-tree-sortable/) |
+| [**bugcontext-ai**](https://github.com/ductinhkzz/bugcontext-ai) | 100% local-first Chrome MV3 extension capturing DOM repro steps, redacted 4xx/5xx network logs, and Playwright specs for AI coding agents. | `Chrome MV3` `Playwright` `Local-First` · [Website](https://ductinhkzz.github.io/bugcontext-ai/) · [Chrome Web Store](https://chromewebstore.google.com/detail/bugcontext-ai-%E2%80%94-local-bug/nohpjfjoiinpegfchpejlnchimelldpn) |
+| [**react-calendar-timeline-v2**](https://github.com/ductinhkzz/react-calendar-timeline-v2) | Modern, responsive React 18+ calendar timeline component with custom headers, markers, and drag/resize interactions. | `React` `JavaScript` · `npm i react-calendar-timeline-v2` |
+| [**c4-model-books-store-system**](https://github.com/ductinhkzz/c4-model-books-store-system) | Event-driven Books Store System modeled as architecture-as-code with the C4 Model and Structurizr DSL. | `Go` `PostgreSQL` `Kafka` `Elasticsearch` `Memcached` |
+| [**react-heatmap**](https://github.com/ductinhkzz/react-heatmap) | Lightweight TypeScript SVG calendar heatmap component with horizontal and vertical layouts. | `React` `TypeScript` `SVG` · `npm i react-beautiful-heatmap` |
 
+---
+
+## Currently Building
+
+- **Visual Database Subsetter, PII Anonymizer & Deterministic Seed Studio** *(upcoming open-source release)* — A local-first tool for PostgreSQL, MySQL, and SQLite that extracts foreign-key-safe subsets, deterministically masks sensitive columns, and generates reproducible dev/CI seeds.
+
+---
+
+## Selected Open Source Contributions
+
+- [**themesberg/flowbite-react#746**](https://github.com/themesberg/flowbite-react/pull/746) — Fixed custom `theme` prop resolution in the `Button` component.
+
+---
+
+## Core Stack
+
+- **Frontend & UI Systems:** TypeScript, React 19, Next.js, Tailwind CSS, shadcn/ui, `@dnd-kit`, SVG/Canvas UIs
+- **Backend & Data:** Node.js, NestJS, PostgreSQL, Redis, SQLite, Apache Kafka, Elasticsearch
+- **Architecture & Tooling:** C4 Model / Structurizr, Docker, Playwright, Vitest/Jest, GitHub Actions CI/CD
