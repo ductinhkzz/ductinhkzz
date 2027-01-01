@@ -10,7 +10,7 @@ I have 5+ years of experience building production fullstack web applications, hi
 
 | Project | Description | Stack / Links |
 | :--- | :--- | :--- |
-| [**graftdb**](https://github.com/ductinhkzz/graftdb) | Local-first visual database subsetter, deterministic PII anonymizer & Prisma/Drizzle seed studio for PostgreSQL & SQLite. | `TypeScript` `PostgreSQL` `SQLite` `React 19` `shadcn/ui` · [v0.1.0 Release](https://github.com/ductinhkzz/graftdb/releases/tag/v0.1.0) · [Benchmarks](https://github.com/ductinhkzz/graftdb/blob/main/BENCHMARKS.md) |
+| [**graftdb**](https://github.com/ductinhkzz/graftdb) | Local-first visual database subsetter, deterministic PII anonymizer & Prisma/Drizzle seed studio for PostgreSQL & SQLite. | `TypeScript` `PostgreSQL` `SQLite` `React 19` `shadcn/ui` · [npm](https://www.npmjs.com/package/@ghost-alpha/graftdb) (`npx @ghost-alpha/graftdb`) · [Releases](https://github.com/ductinhkzz/graftdb/releases/latest) · [Benchmarks](https://github.com/ductinhkzz/graftdb/blob/main/BENCHMARKS.md) |
 | [**dnd-tree-sortable**](https://github.com/ductinhkzz/dnd-tree-sortable) | Accessible drag-and-drop React sortable tree & shadcn/ui registry with virtualization, keyboard controls, and controlled state. | `React 19` `Tailwind v4` `@dnd-kit` · [Live Demo](https://ductinhkzz.github.io/dnd-tree-sortable/) |
 | [**bugcontext-ai**](https://github.com/ductinhkzz/bugcontext-ai) | 100% local-first Chrome MV3 extension capturing DOM repro steps, redacted 4xx/5xx network logs, and Playwright specs for AI coding agents. | `Chrome MV3` `Playwright` `Local-First` · [Website](https://ductinhkzz.github.io/bugcontext-ai/) · [Chrome Web Store](https://chromewebstore.google.com/detail/bugcontext-ai-%E2%80%94-local-bug/nohpjfjoiinpegfchpejlnchimelldpn) |
 | [**react-calendar-timeline-v2**](https://github.com/ductinhkzz/react-calendar-timeline-v2) | Modern, responsive React 18+ calendar timeline component with custom headers, markers, and drag/resize interactions. | `React` `JavaScript` · `npm i react-calendar-timeline-v2` |
@@ -21,7 +21,7 @@ I have 5+ years of experience building production fullstack web applications, hi
 
 ## Currently Building
 
-- [**graftdb**](https://github.com/ductinhkzz/graftdb) *(v0.1.0 released!)* — Next up: MySQL/MariaDB dialect adapter, npm registry publishing with provenance, and incremental subset diffs.
+- [**graftdb**](https://github.com/ductinhkzz/graftdb) *(live on npm with Sigstore provenance — `npx @ghost-alpha/graftdb`)* — Next up: MySQL 8+ dialect adapter, `graftdb init` interactive wizard, and a reusable GitHub Action for CI PII leak gates. ([Launch write-up on Dev.to](https://dev.to/ductinhkzz/stop-downloading-200gb-prod-dumps-local-first-db-subsetting-pii-anonymization-in-typescript-knj))
 
 ---
 
